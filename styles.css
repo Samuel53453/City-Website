@@ -1,0 +1,136 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: "Arimo", sans-serif;
+
+}
+
+img {
+    width: 100px;
+}
+
+.hero-text{
+    color: white;
+    text-shadow: 0px 0px 5px black;
+    padding: 6px 8px;
+}
+
+#hero-header {
+    font-size: 40px;
+    margin-bottom: 0px;
+}
+
+#hero-subheader {
+    font-size: 20px;
+    max-width: 500px;
+    width: 90%;
+    font-weight: 300;
+    text-shadow: 1px 1px 4px black;
+}
+
+.hero {
+    overflow: hidden;
+    background-image: url("https://images7.alphacoders.com/103/1037113.jpg");
+    background-size: cover;
+    width: 100%;
+    background-position: 50%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.activity-header {
+    color: white;
+    margin: 60px 0px;
+    font-size: 30px;
+}
+
+.activity {
+    background-color: #1D3557;
+    overflow: hidden;
+    height: 500px;
+    color: white;
+}
+
+.pictures {
+    border-radius: 50%;
+    border: 5px solid white;
+    width: 150px;
+    height: 150px;
+}
+
+.three-columns {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.column {
+    width: 225px;
+}
+
+.guide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.guide-content {
+    width: 1000px;
+    background-color: #E63946;
+    margin: 50px auto;
+    border-radius: 50px;
+    display: flex;
+    direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 40px 20px  ;
+
+}
+
+.avatar {
+    width: 300px;
+    border: 5px solid white;
+}
+
+.guiding {
+    width: 300px;
+    
+}
+
+#guide-header {
+    font-size: 30px;
+    margin-top: 100px;
+}
+
+#guide-content {
+    font-size: 20px;
+    font-weight: 300;
+}
+
+#guide-name {
+    font-size: 18px;
+    font-weight: 500;
+    text-align: end;
+    padding-top: 100px;
+}
