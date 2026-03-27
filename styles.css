@@ -45,11 +45,11 @@ img {
 
 .hero {
     overflow: hidden;
-    background-image: url("https://images7.alphacoders.com/103/1037113.jpg");
+    background-image: url("https://bsdcity-official.com/wp-content/uploads/2025/06/bsd-city-akses-bsd-city-jalan-bsd-city.webp");
     background-size: cover;
     width: 100%;
     background-position: 50%;
-    height: 500px;
+    height: 80vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -66,21 +66,26 @@ img {
 .activity {
     background-color: #1D3557;
     overflow: hidden;
-    height: 500px;
+    height: 600px;
     color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .pictures {
     border-radius: 50%;
     border: 5px solid white;
-    width: 150px;
-    height: 150px;
+    min-width: 150px;
+    min-height: 150px;
+    object-fit: cover; /* Prevents image squishing */
+
 }
 
 .three-columns {
     display: flex;
     justify-content: space-around;
-    margin-top: 50px;
+    margin: 20px;
     flex-wrap: wrap;
     gap: 20px;
 }
